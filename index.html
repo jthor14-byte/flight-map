@@ -73,6 +73,42 @@
   line-height: 14px;
   text-shadow: 0 0 2px white, 0 0 2px white;
 }
+    /* Mobile-friendly layout */
+@media (max-width: 768px) {
+  html, body {
+    height: auto;
+    overflow: auto;
+  }
+
+  #app {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+
+  #map {
+    order: -1;
+    width: 100%;
+    height: 50vh;
+    min-height: 280px;
+  }
+
+  #sidebar {
+    width: 100%;
+    box-sizing: border-box;
+    border-right: none;
+    overflow: visible;
+  }
+
+  select, input {
+    box-sizing: border-box;
+    font-size: 16px;
+  }
+
+  canvas {
+    max-width: 100%;
+  }
+}
   </style>
 </head>
 
